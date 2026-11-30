@@ -92,19 +92,19 @@ const ESCALA_MAX = 1.90f0
         )
 
         # Estilos de texto
-        header_style = TextStyle(
+        header_style = TextStyle(;
             color = Vec4f(0.1, 0.5, 0.8, 1.0),
             size_px = 32
         )
-        file_style = TextStyle(
+        file_style = TextStyle(;
             color = Vec4f(0.4, 0.4, 0.4, 1.0),
             size_px = 12
         )
-        err_style = TextStyle(
+        err_style = TextStyle(;
             color = Vec4f(1.0, 0.0, 0.0, 1.0),
             size_px = 16
         )
-        ok_style = TextStyle(
+        ok_style = TextStyle(;
             color = Vec4f(0.0, 1.0, 0.0, 1.0),
             size_px = 16
         )
