@@ -2,7 +2,7 @@
 
 julia_version = "1.13.4"
 manifest_format = "2.1"
-project_hash = "1be5b4888f2a439e6c34dec401650996fea5fe03"
+project_hash = "633b9a442ca579f2a491ca9b5f2b189e6b4a38bd"
 
 [[deps.ATK_jll]]
 deps = ["Artifacts", "Glib_jll", "JLLWrappers", "Libdl"]
@@ -38,12 +38,6 @@ version = "0.4.0"
 [[deps.Artifacts]]
 uuid = "56f22d72-fd6d-98f1-02f0-08ddc0907c33"
 version = "1.11.0"
-
-[[deps.AsignacionesPopApp]]
-deps = ["DataFrames", "Dates", "Fugl", "Graphs", "GraphsFlows", "NativeFileDialog", "Printf", "SimpleTraits", "SparseArrays", "StatsBase", "XLSX"]
-path = "."
-uuid = "9cf88b68-091b-4e16-8f63-6bed0de31c60"
-version = "0.0.1"
 
 [[deps.AxisArrays]]
 deps = ["Dates", "IntervalSets", "IterTools", "RangeArrays"]
@@ -335,18 +329,11 @@ uuid = "559328eb-81f9-559d-9380-de523a88c83c"
 version = "1.0.19+0"
 
 [[deps.Fugl]]
-deps = ["ColorTypes", "FileIO", "FreeTypeAbstraction", "FunctionWrappers", "GLAbstraction", "GLFW", "GeometryBasics", "ImageCore", "ImageIO", "IndirectArrays", "InteractiveUtils", "LinearAlgebra", "ModernGL", "Tokenize"]
-git-tree-sha1 = "aba1f1071858a12953c7b37396575e33939f3ade"
-repo-rev = "master"
-repo-url = "https://github.com/ErikBuer/Fugl.jl"
+deps = ["ColorTypes", "FileIO", "FreeTypeAbstraction", "GLAbstraction", "GLFW", "GeometryBasics", "ImageCore", "ImageIO", "IndirectArrays", "InteractiveUtils", "LinearAlgebra", "ModernGL", "Tokenize"]
+git-tree-sha1 = "8368bd4ef9c7adca99d50b43b4310b889a78bbac"
+registries = "General"
 uuid = "a78eb1c3-f9be-4b1a-a708-e7053b7f16d7"
 version = "0.6.1"
-
-[[deps.FunctionWrappers]]
-git-tree-sha1 = "d62485945ce5ae9c0c48f124a84998d755bae00e"
-registries = "General"
-uuid = "069b7b12-0de2-55c6-9aab-29f3d0a68a2e"
-version = "1.1.3"
 
 [[deps.Future]]
 deps = ["Random"]
@@ -994,10 +981,10 @@ version = "1.4.3"
 
 [[deps.PrecompileTools]]
 deps = ["Preferences"]
-git-tree-sha1 = "1e697ad6f68af89cd3651bbe9b4a7b5d800adf5a"
+git-tree-sha1 = "edbeefc7a4889f528644251bdb5fc9ab5348bc2c"
 registries = "General"
 uuid = "aea7be01-6a6a-4083-8856-8a6e6704d82a"
-version = "1.4.0"
+version = "1.3.4"
 
 [[deps.Preferences]]
 deps = ["TOML"]
@@ -1335,11 +1322,11 @@ uuid = "e3aaa7dc-3e4b-44e0-be63-ffb868ccd7c1"
 version = "0.1.3"
 
 [[deps.XLSX]]
-deps = ["Colors", "Dates", "OrderedCollections", "PrecompileTools", "Printf", "Random", "Tables", "UUIDs", "Unicode", "XML", "ZipArchives"]
-git-tree-sha1 = "0a320ef31d24ccad11d2d22459e4f5c9f456a184"
+deps = ["Colors", "Dates", "OrderedCollections", "Parsers", "PrecompileTools", "Printf", "Random", "Tables", "UUIDs", "Unicode", "XML", "ZipArchives"]
+git-tree-sha1 = "ee1a4eab819c3a73e6544e52387244f7079c249f"
 registries = "General"
 uuid = "fdbf4ff8-1666-58a4-91e7-1b58723a45e0"
-version = "0.12.4"
+version = "0.13.4"
 weakdeps = ["FileIO", "StyledStrings"]
 
     [deps.XLSX.extensions]
