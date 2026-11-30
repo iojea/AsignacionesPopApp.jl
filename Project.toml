@@ -1,3 +1,8 @@
+name = "AsignacionesPopApp"
+uuid = "9cf88b68-091b-4e16-8f63-6bed0de31c60"
+version = "0.0.1"
+authors = ["Ignacio Ojea <iojea@dm.uba.ar>"]
+
 [deps]
 DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
 Dates = "ade2ca70-3891-5945-98fb-dc099432e06a"
