@@ -17,7 +17,7 @@ StatsBase = "2913bbd2-ae8a-5f71-8c99-4fb6c76f3a91"
 XLSX = "fdbf4ff8-1666-58a4-91e7-1b58723a45e0"
 
 [sources]
-Fugl = {rev = "1c0134161a04aa7dfe4db7e12503e0999cfb1703", url = "https://github.com/ErikBuer/Fugl.jl"}
+Fugl = {rev = "master", url = "https://github.com/ErikBuer/Fugl.jl"}
 
 [compat]
 DataFrames = "1.8.2"
