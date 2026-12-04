@@ -570,8 +570,8 @@ const ANCHO_ESTADO = 45
         Fugl.run(
             entorno,
             title = "Asignación",
-            window_width_px = ANCHO_WIN,
-            window_height_px = ALTO_WIN
+            window_width_points = ANCHO_WIN,
+            window_height_points = ALTO_WIN
         )
         
         return nothing
