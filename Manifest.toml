@@ -2,7 +2,7 @@
 
 julia_version = "1.13.4"
 manifest_format = "2.1"
-project_hash = "633b9a442ca579f2a491ca9b5f2b189e6b4a38bd"
+project_hash = "e2552d347e9ab35b76d593132c6cfd5492c5107d"
 
 [[deps.ATK_jll]]
 deps = ["Artifacts", "Glib_jll", "JLLWrappers", "Libdl"]
@@ -38,6 +38,12 @@ version = "0.4.0"
 [[deps.Artifacts]]
 uuid = "56f22d72-fd6d-98f1-02f0-08ddc0907c33"
 version = "1.11.0"
+
+[[deps.AsignacionesPopApp]]
+deps = ["DataFrames", "Dates", "Fugl", "Graphs", "GraphsFlows", "NativeFileDialog", "Printf", "SimpleTraits", "SparseArrays", "StatsBase", "XLSX"]
+path = "."
+uuid = "9cf88b68-091b-4e16-8f63-6bed0de31c60"
+version = "0.0.1"
 
 [[deps.AxisArrays]]
 deps = ["Dates", "IntervalSets", "IterTools", "RangeArrays"]
@@ -329,11 +335,18 @@ uuid = "559328eb-81f9-559d-9380-de523a88c83c"
 version = "1.0.19+0"
 
 [[deps.Fugl]]
-deps = ["ColorTypes", "FileIO", "FreeTypeAbstraction", "GLAbstraction", "GLFW", "GeometryBasics", "ImageCore", "ImageIO", "IndirectArrays", "InteractiveUtils", "LinearAlgebra", "ModernGL", "Tokenize"]
-git-tree-sha1 = "8368bd4ef9c7adca99d50b43b4310b889a78bbac"
-registries = "General"
+deps = ["ColorTypes", "FileIO", "FreeTypeAbstraction", "FunctionWrappers", "GLAbstraction", "GLFW", "GeometryBasics", "ImageCore", "ImageIO", "IndirectArrays", "InteractiveUtils", "LinearAlgebra", "ModernGL", "Tokenize"]
+git-tree-sha1 = "aba1f1071858a12953c7b37396575e33939f3ade"
+repo-rev = "master"
+repo-url = "https://github.com/ErikBuer/Fugl.jl.git"
 uuid = "a78eb1c3-f9be-4b1a-a708-e7053b7f16d7"
 version = "0.6.1"
+
+[[deps.FunctionWrappers]]
+git-tree-sha1 = "d62485945ce5ae9c0c48f124a84998d755bae00e"
+registries = "General"
+uuid = "069b7b12-0de2-55c6-9aab-29f3d0a68a2e"
+version = "1.1.3"
 
 [[deps.Future]]
 deps = ["Random"]
