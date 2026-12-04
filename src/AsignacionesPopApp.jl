@@ -51,6 +51,9 @@ const ALTO_BTN_TXT = 50
 const ANCHO_ESTADO = 45
 
     function (@main)(ARGS)
+        dpi_ref = Fugl.create_dpi_scaling_ref()
+        ultima_escala = Ref(1.0f0)
+
         button1_interaction = Ref(InteractionState())
         button2_interaction = Ref(InteractionState())
         button3_interaction = Ref(InteractionState())
@@ -217,6 +220,26 @@ const ANCHO_ESTADO = 45
         end
         ######################################## APP #########################################
         function entorno()
+            ancho_actual, alto_actual = Fugl.get_logical_size(dpi_ref)
+            
+            if ancho_actual > 0 && alto_actual > 0
+                nueva_escala = min(
+                    ancho_actual / Float32(ANCHO_WIN),
+                    alto_actual / Float32(ALTO_WIN)
+                )
+
+                nueva_escala = clamp(
+                    nueva_escala,
+                    ESCALA_MIN,
+                    ESCALA_MAX
+                )
+
+                if abs(nueva_escala - ultima_escala[]) > 0.01f0
+                    Fugl.set_manual_scaling!(dpi_ref, nueva_escala)
+                    ultima_escala[] = nueva_escala
+                end
+            end
+
             apppath = Base.pathof(AsignacionesPopApp)
 
             im = joinpath(
