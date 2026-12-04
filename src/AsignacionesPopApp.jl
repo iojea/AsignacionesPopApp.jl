@@ -69,7 +69,7 @@ const ESCALA_MAX = 1.90f0
         # Estilos de botón
         normal_style = ContainerStyle(
             background_color = Vec4f(0.9, 0.9, 0.9, 1.0),
-            border_color = Vec4f(0.8, 0.8, 0.8, 1.0),
+            border_color = Vec4f(0.75, 0.75, 0.75, 1.0),
             border_width = 2.0f0,
             padding = 1.0f0,
             corner_radius = 6.0f0
