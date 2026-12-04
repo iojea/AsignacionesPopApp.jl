@@ -220,25 +220,25 @@ const ANCHO_ESTADO = 45
         end
         ######################################## APP #########################################
         function entorno()
-            ancho_actual, alto_actual = Fugl.get_logical_size(dpi_ref)
+            # ancho_actual, alto_actual = get_logical_size(dpi_ref)
             
-            if ancho_actual > 0 && alto_actual > 0
-                nueva_escala = min(
-                    ancho_actual / Float32(ANCHO_WIN),
-                    alto_actual / Float32(ALTO_WIN)
-                )
+            # if ancho_actual > 0 && alto_actual > 0
+            #     nueva_escala = min(
+            #         ancho_actual / Float32(ANCHO_WIN),
+            #         alto_actual / Float32(ALTO_WIN)
+            #     )
 
-                nueva_escala = clamp(
-                    nueva_escala,
-                    ESCALA_MIN,
-                    ESCALA_MAX
-                )
+            #     nueva_escala = clamp(
+            #         nueva_escala,
+            #         ESCALA_MIN,
+            #         ESCALA_MAX
+            #     )
 
-                if abs(nueva_escala - ultima_escala[]) > 0.01f0
-                    Fugl.set_manual_scaling!(dpi_ref, nueva_escala)
-                    ultima_escala[] = nueva_escala
-                end
-            end
+            #     if abs(nueva_escala - ultima_escala[]) > 0.01f0
+            #         Fugl.set_manual_scaling!(dpi_ref, nueva_escala)
+            #         ultima_escala[] = nueva_escala
+            #     end
+            # end
 
             apppath = Base.pathof(AsignacionesPopApp)
 
@@ -571,7 +571,8 @@ const ANCHO_ESTADO = 45
             entorno,
             title = "Asignación",
             window_width_points = ANCHO_WIN,
-            window_height_points = ALTO_WIN
+            window_height_points = ALTO_WIN,
+            dpi_scaling = dpi_ref
         )
         
         return nothing
