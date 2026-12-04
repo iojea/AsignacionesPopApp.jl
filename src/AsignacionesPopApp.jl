@@ -90,19 +90,19 @@ const ANCHO_ESTADO = 45
         # Estilos de texto
         header_style = TextStyle(;
             color = Vec4f(0.1,0.3,1.0, 1.0),
-            size_px = 32
+            size_points = 32
         )
         file_style = TextStyle(;
             color = Vec4f(0.4, 0.4, 0.4, 1.0),
-            size_px = 12
+            size_points = 12
         )
         err_style = TextStyle(;
             color = Vec4f(1.0, 0.0, 0.0, 1.0),
-            size_px = 16
+            size_points = 16
         )
         ok_style = TextStyle(;
             color = Vec4f(0.0, 1.0, 0.0, 1.0),
-            size_px = 16
+            size_points = 16
         )
 
         ### Textos
